@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashutosh Sahoo | Java full-stack developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5fb;--card:#fff;--ink:#121a3a;--mute:#56607f;--blue:#2440d8;--gold:#ffb627;--line:#dbe0f0}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+a{color:var(--blue)}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.w{max-width:1100px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:var(--blue)}nav .w{display:flex;flex-wrap:wrap;gap:6px 22px;padding-top:14px;padding-bottom:14px}
+nav a{color:#fff;text-decoration:none}.logo{margin-right:auto;font-weight:800;font-size:1.2rem}
+header{background:var(--blue);color:#fff;padding:60px 0 90px;clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}
+header .w{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+h1{font-size:clamp(2.8rem,7vw,5rem);letter-spacing:-.03em;margin-bottom:18px}header p{max-width:46ch;color:#e2e7ff}
+.btn{display:inline-block;margin:26px 12px 0 0;padding:11px 22px;border-radius:40px;border:2px solid var(--gold);color:#fff;text-decoration:none;font-weight:600}
+.btn.fill{background:var(--gold);color:#121a3a}
+.code{background:#fff;color:#121a3a;border-radius:16px;box-shadow:14px 14px 0 var(--gold);transform:rotate(2deg);overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid #dbe0f0;font-weight:600}
+.bar button{font:inherit;background:#2440d8;color:#fff;border:0;border-radius:8px;padding:5px 16px;cursor:pointer}
+pre{padding:18px;font:14px/1.8 ui-monospace,Consolas,monospace;overflow-x:auto}pre b{color:#2440d8}pre i{color:#a85a00;font-style:normal}
+output{display:block;padding:12px 18px;background:#121a3a;color:#ffd375;min-height:74px;font:14px/1.7 ui-monospace,monospace;white-space:pre-wrap}
+section{padding:60px 0}h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:28px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}dl div{padding:12px 0;border-bottom:1px solid var(--line)}dt{font-weight:700;color:var(--blue)}
+.row{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--line)}.row span{color:var(--mute)}.row p,.row li{color:var(--mute)}.row ul{padding-left:18px}
+h3.sub{margin:36px 0 12px;font-size:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-bottom:22px}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}article img{width:100%;aspect-ratio:3/2;object-fit:contain;background:#fff;display:block}
+article>div{padding:20px}article small{color:var(--blue);font-weight:600}article p{color:var(--mute);margin:8px 0}article a{margin-right:16px;font-weight:600}
+footer{background:var(--ink);color:#fff;padding:60px 0}footer a{color:var(--gold);display:inline-block;margin:0 22px 8px 0}
+@media(max-width:800px){header .w,.two{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:4px}.code{transform:none;box-shadow:8px 8px 0 var(--gold)}header>.w>*{min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.soc{display:flex;flex-wrap:wrap;gap:18px;margin-top:24px}.soc a{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0;min-width:92px;text-decoration:none;font-size:.85rem}
+.soc i{display:grid;place-items:center;width:62px;height:62px;border-radius:50%;border:2px solid var(--gold);font-size:30px;transition:.3s}
+.soc a:hover i,.soc a:focus-visible i{background:var(--gold);color:var(--ink);transform:translateY(-8px) rotate(360deg)}
+article{transition:transform .3s,box-shadow .3s}article:hover{transform:translateY(-8px);box-shadow:0 18px 30px #2440d82e}
+.btn{transition:transform .2s}.btn:hover{transform:translateY(-4px)}
+@media(prefers-reduced-motion:no-preference){
+header h1,header p,.btn{animation:up .8s both}header p{animation-delay:.15s}.btn{animation-delay:.3s}
+.code{animation:float 5s ease-in-out infinite}.code:hover,.code:focus-within{animation-play-state:paused}
+.soc i{animation:bob 2.4s ease-in-out infinite}.soc a:nth-child(even) i{animation-delay:1.2s}.soc a:hover i{animation:none}
+.hide{opacity:0;translate:0 40px}.show{transition:opacity .7s,translate .7s,transform .3s,box-shadow .3s}}
+@keyframes up{from{opacity:0;translate:0 30px}}@keyframes float{50%{translate:0 -14px}}@keyframes bob{50%{translate:0 -6px}}
+</style><link rel="stylesheet" href="css/ionicons.min.css"></head><body>
+<nav><div class="w"><a class="logo" href="#top">Ashutosh Sahoo</a><a href="#about">About</a><a href="#resume">Resume</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+<header id="top"><div class="w"><div><h1>Hi, I’m Ashutosh.</h1><p>A software developer working with Java, SQL, Spring Boot and Angular to build full-stack web applications.</p>
+<a class="btn fill" href="#projects">See my projects</a><a class="btn" href="Ashutosh_Sahoo_Resume.pdf" download>Download resume</a></div>
+<div class="code"><div class="bar"><span>Ashutosh.java</span><button id="run">Run</button></div>
+<pre><b>public class</b> Ashutosh {
+  <b>public static void</b> main(String[] args) {
+    var stack = List.of(<i>"Java"</i>,
+        <i>"Spring Boot"</i>, <i>"Angular"</i>);
+    System.out.println(<i>"Building with "</i>
+        + String.join(<i>", "</i>, stack));
+  }
+}</pre><output id="out" aria-live="polite">Press Run to see the output.</output></div></div></header>
+<main>
+<section id="about"><div class="w two"><div><h2>About me</h2><p>I enjoy solving problems with clean, testable and maintainable code. I have worked in Agile teams on application modules and database-backed web apps, and I want to contribute to software that makes a real difference.</p><p><br>Based in Odisha, India. I speak English, Hindi and Odia, and I enjoy travel, travel photography and riding.</p></div>
+<dl><div><dt>Languages</dt><dd>C, Java, SQL</dd></div><div><dt>Frameworks</dt><dd>Spring Boot, Spring MVC, Hibernate, Spring Data JPA, Angular</dd></div><div><dt>Databases</dt><dd>MySQL, MongoDB, Oracle</dd></div><div><dt>Tools</dt><dd>Git, GitHub, GitLab, Maven</dd></div><div><dt>Strengths</dt><dd>Problem solving, critical thinking, communication, teamwork, time management</dd></div></dl></div></section>
+<section id="resume"><div class="w"><h2>Resume</h2><h3 class="sub">Experience</h3>
+<div class="row"><span>Jul 2025 – Present</span><div><h4>Software Developer Intern, Infosys, Bhubaneswar</h4><ul><li>Contributed to Java business logic, writing clean, testable and maintainable code.</li><li>Worked with cross-functional Agile teams to design, build and evaluate application modules.</li><li>Took part in corporate training, mentorship and real project delivery.</li></ul></div></div>
+<h3 class="sub">Education</h3><div class="row"><span>2024 – 2026</span><div><h4>Master of Computer Applications</h4><p>Biju Patnaik University of Technology</p></div></div><div class="row"><span>2021 – 2024</span><div><h4>B.Sc. Computer Science</h4><p>Berhampur University, CGPA 8.6</p></div></div><div class="row"><span>2019 – 2021</span><div><h4>Intermediate in Science</h4><p>Mount Litera Zee School, 75%</p></div></div>
+<h3 class="sub">Certifications from Infosys</h3><div class="row"><span>Jul 2025</span><div><h4>Programming using Java</h4><p>Infosys</p></div></div><div class="row"><span>Aug 2025</span><div><h4>Data structures and algorithms using Java</h4><p>Infosys</p></div></div><div class="row"><span>Sep 2025</span><div><h4>Database management systems</h4><p>Infosys</p></div></div><div class="row"><span>Dec 2025</span><div><h4>Spring 5 basics with Spring Boot</h4><p>Infosys</p></div></div><div class="row"><span>Jan 2026</span><div><h4>Angular</h4><p>Infosys</p></div></div></div></section>
+<section id="projects"><div class="w"><h2>Projects</h2><div class="grid"><article><img src="images/project-1.jpg" alt="Screenshot of Car rental management" loading="lazy"><div><h3>Car rental management</h3><small>PHP, MySQL</small><p>User and admin modules with secure sign-in, car search, availability tracking and booking.</p><a href="https://ashutosh71.page.gd/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/Ashutosh3071/car_rental" target="_blank" rel="noopener">Code</a></div></article><article><img src="images/project-tour.jpg" alt="Screenshot of Tour management" loading="lazy"><div><h3>Tour management</h3><small>JavaScript, CSS, HTML</small><p>Users browse and book tours while administrators manage packages and bookings.</p><a href="https://tour-management-cyan.vercel.app" target="_blank" rel="noopener">Live site</a><a href="https://github.com/Ashutosh3071/Tour-management" target="_blank" rel="noopener">Code</a></div></article><article><img src="https://github.com/user-attachments/assets/e68749d3-b1d3-446c-ba29-b7d8a031f535" alt="Screenshot of NeoBank360" loading="lazy" onerror="this.remove()"><div><h3>NeoBank360</h3><small>Java</small><p>A full-stack digital banking platform for accounts, transfers, budgets, loans, bills and rewards.</p><a href="https://github.com/Ashutosh3071/NeoBank360" target="_blank" rel="noopener">Code</a></div></article></div><div class="grid"><article><div><h3>TaskFlow</h3><small>Java, Spring Boot, Angular, MySQL</small><p>Create tasks, set priorities, update status and follow progress on a dashboard.</p><a href="https://github.com/Ashutosh3071/TaskFlow" target="_blank" rel="noopener">Code</a></div></article><article><div><h3>MCart</h3><small>Angular</small><p>Reusable components, signals for cart and wish list, routing, forms and server-side rendering.</p><a href="https://github.com/Ashutosh3071/MCart" target="_blank" rel="noopener">Code</a></div></article><article><div><h3>Issue tracker</h3><small>Java</small><p>Bug tracking with status history and roles for admins, developers and testers.</p><a href="https://github.com/Ashutosh3071/IssueTracker" target="_blank" rel="noopener">Code</a></div></article><article><div><h3>Fanta website</h3><small>HTML, CSS, JavaScript</small><p>A scroll-animated landing page built with GSAP and ScrollTrigger.</p><a href="https://fanta-website-lyart.vercel.app" target="_blank" rel="noopener">Live site</a><a href="https://github.com/Ashutosh3071/fanta-website" target="_blank" rel="noopener">Code</a></div></article></div></div></section>
+</main>
+<footer id="contact"><div class="w"><h2>Let’s talk</h2><p>ashutoshsahoo753@gmail.com</p><div class="soc"><a href="mailto:ashutoshsahoo753@gmail.com" target="_blank" rel="noopener"><i class="ion ion-ios-mail" aria-hidden="true"></i><span>Email</span></a><a href="tel:+919348203071" target="_blank" rel="noopener"><i class="ion ion-ios-call" aria-hidden="true"></i><span>+91 93482 03071</span></a><a href="https://www.linkedin.com/in/ashutosh3071/" target="_blank" rel="noopener"><i class="ion ion-logo-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a><a href="https://github.com/Ashutosh3071" target="_blank" rel="noopener"><i class="ion ion-logo-github" aria-hidden="true"></i><span>GitHub</span></a><a href="https://www.instagram.com/ashutosh_sahoo./" target="_blank" rel="noopener"><i class="ion ion-logo-instagram" aria-hidden="true"></i><span>Instagram</span></a><a href="https://www.facebook.com/profile.php?id=100057731331068" target="_blank" rel="noopener"><i class="ion ion-logo-facebook" aria-hidden="true"></i><span>Facebook</span></a></div></div></footer>
+<script>
+const out=document.getElementById('out');let t;
+document.getElementById('run').onclick=()=>{clearInterval(t);const s='> Building with Java, Spring Boot, Angular\n> Process finished with exit code 0';let i=0;out.textContent='';t=setInterval(()=>{out.textContent=s.slice(0,++i);if(i>=s.length)clearInterval(t)},22)};
+</script><script>
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('hide');io.unobserve(e.target)}}));
+document.querySelectorAll('h2,.row,article,dl div').forEach(el=>{el.classList.add('hide','show');io.observe(el)})}
+</script></body></html>
